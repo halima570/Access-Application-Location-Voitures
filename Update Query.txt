@@ -1,0 +1,17 @@
+35- Créer une requéte qui permet de modifier I'adresse du client
+dont le CIN est TA25841 a « Avenue Ibn Toumert El Jadida »
+
+36- Créer une requéte qui permet de modifier l’email et le
+numéro de téléphone du client dont le CIN est JT58421 a
+« amalfillali@gmail.com » et « 0661225878 »
+respectivement.
+
+37- Créer une requéte qui augmente tous les cotits de
+réservation par jour pour toutes les voitures de 15%.
+
+38- Créer une requéte qui permet de baisser de 100 DH le cotit
+de réservation par jour pour toutes les voitures fabriquées
+avant 2017.
+
+39- Créer une requéte qui augmente le cout de réservation par jour de 20% pour toutes les voitures Audi à essence.
+

@@ -1,0 +1,11 @@
+40. Créer une requéte qui permet de supprimer le modéle
+Classe A de la table modele.
+
+41. Créer une requéte qui permet de supprimer toutes les
+réservations pour le mois d'octobre de l'année 2020.
+
+42. Créer une requéte qui permet de supprimer toutes les
+réservations du client dont le code est TA25841.
+
+43. Créer une requéte qui permet de supprimer la marque BMW
+

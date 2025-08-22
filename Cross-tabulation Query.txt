@@ -1,0 +1,16 @@
+52- Créer une requéte d’analyse croisée pour afficher le nombre
+de voitures par marque et par carburant.
+
+53- Créer une requéte d’analyse croisée pour afficher le nombre
+de voitures réservées par sexe et par marque.
+
+54- Créer une requéte d’analyse croisée pour afficher le nombre
+de voitures réservées par marque et année.
+
+55- Créer une requéte d'analyse croisée pour afficher le chiffre
+d'affaires réalisé par marque et par année.
+
+56- Créer une requéte d'analyse croisée pour afficher le chiffre
+d'affaires réalisé par type de carburant et par année.
+
+57- Créer une requéte d'analyse croisée pour afficher le chiffre

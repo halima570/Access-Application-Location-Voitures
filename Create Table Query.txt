@@ -1,0 +1,12 @@
+44. Créer une table contenant les clientes femmes.
+
+45. Créer une table contenant le matricule, la puissance, le type
+de carburant et le modeéle de toutes les voitures Ford.
+
+46. Créer une table contenant le nom du client, le matricule, la
+durée de la réservation et le montant de la réservation pour
+chaque réservation pour l'année 2020.
+
+47. Créer une table contenant le matricule, la puissance, le
+modéle et le chiffre d'affaires réalisé par chaque voiture de
+marque Audi entre 2017 et 2019.

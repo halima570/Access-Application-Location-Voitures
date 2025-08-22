@@ -1,0 +1,15 @@
+48. Créer une table nommée ResAgence contenant le nom du
+client, le matricule, le modeéle, la marque, la date de début et
+la date de fin de chaque réservation pour l'année 2020.
+
+49. Ajouter a la table ResAgence les informations des
+réservations effectuées avant le 01/05/2016.
+
+50. Ajouter a la table ResAgence les réservations faites par les
+hommes au cours de l'année 2016.
+
+51. Ajouter a la table ResAgence les réservations pour l'année
+
+2017 pour lesquelles la voiture réservée est de la marque
+Audi.
+
