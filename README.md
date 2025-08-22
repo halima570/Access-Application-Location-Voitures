@@ -16,8 +16,21 @@ Une application complète de gestion de location de voitures développée avec M
 ---
 
 ## Captures d'écran
+### Authentification
 
+<p align="center">
+<img width="286" height="407" alt="image" src="https://github.com/user-attachments/assets/ec26b44d-b180-4fb3-81ce-d3a88e03c9ba" />
+</p>
 
+### Menu
+<p align="center">
+<img width="929" height="413" alt="image" src="https://github.com/user-attachments/assets/c9eb8a07-ecbb-446d-8ade-68801c95b079" />
+</p>
+
+### Liste des Clients
+<p align="center">
+<img width="680" height="422" alt="image" src="https://github.com/user-attachments/assets/f7d40275-25b0-497e-98ae-604443742295" />
+</p>
 
 ---
 
